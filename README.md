@@ -1,12 +1,12 @@
 # 🌻 Sunny Days
 
-\<p align="center">   \<em>A little adventure under the sunny sky!\</em> \</p>
+*A little adventure under the sunny sky!*
 
 **Sunny Days** is a 2D pixel-art platformer game developed using Unity. Join Echi on a cheerful adventure through a colorful garden, collect items, manage energy, and explore the environment!
 
 ## 🎮 Gameplay Preview
 
-
+![Sunny Days Gameplay](Screenshots/gameplay.png)
 
 *Echi exploring the garden and collecting items in Sunny Days.*
 
@@ -26,11 +26,11 @@ The game combines simple platformer mechanics with a cheerful pixel-art garden a
 
 ## 🍀 Collectible Items
 
-| Item          | Effect                   |
-| ------------- | ------------------------ |
-| Clover        | Increases in-game money  |
-| Sunflower 🌻  | Restores 5 energy points |
-| Rotten Clover | Reduces 2 energy points  |
+| Item | Effect |
+|---|---|
+| Clover | Increases in-game money |
+| Sunflower 🌻 | Restores 5 energy points |
+| Rotten Clover | Reduces 2 energy points |
 
 ### Energy System
 
@@ -39,11 +39,11 @@ The game combines simple platformer mechanics with a cheerful pixel-art garden a
 
 ## 🕹️ Controls
 
-| Key   | Action     |
-| ----- | ---------- |
-| A / ← | Move Left  |
+| Key | Action |
+|---|---|
+| A / ← | Move Left |
 | D / → | Move Right |
-| Space | Jump       |
+| Space | Jump |
 
 ## 🛠️ Built With
 
@@ -76,13 +76,9 @@ To explore or continue developing this project:
    ```
 
 2. Open Unity Hub.
-
 3. Select **Add Project from Disk**.
-
 4. Choose the cloned `Sunny-Days` folder.
-
 5. Open the project using **Unity 2022.3.62f1**.
-
 6. Allow Unity to import and regenerate the required project files.
 
 ## 📌 Project Status
@@ -95,6 +91,4 @@ Developed with ❤️ using Unity.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Thanks for visiting Sunny Days! 🌻\</strong>
-\</p>
+**Thanks for visiting Sunny Days! 🌻**
